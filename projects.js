@@ -3,7 +3,7 @@ const projects = [
     {
         name: "Figma Portfolio Design",
         description: "A multi-page portfolio showcasing skills and projects designed using Figma.",
-        technologyUsed: ["Figma"],
+        technologyUsed: ["Figma"], 
         year: 2023
       },
 
